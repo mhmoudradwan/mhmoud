@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Landing Page</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Navbar -->
+  <nav class="flex justify-between items-center p-6 bg-white shadow">
+    <h1 class="text-2xl font-bold text-indigo-600">MyBrand</h1>
+    <a href="#contact" class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700">Contact</a>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="text-center py-20 px-6">
+    <h2 class="text-4xl md:text-5xl font-bold mb-4">Build Your Online Presence</h2>
+    <p class="text-lg text-gray-600 mb-6">A modern landing page to showcase your product or service and convert visitors into customers.</p>
+    <a href="#services" class="bg-indigo-600 text-white px-6 py-3 rounded-lg text-lg font-medium hover:bg-indigo-700">Get Started</a>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="py-16 px-6 bg-white">
+    <h3 class="text-3xl font-bold text-center mb-10">Our Services</h3>
+    <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+      <div class="bg-gray-100 p-6 rounded-xl shadow hover:shadow-lg transition">
+        <h4 class="text-xl font-semibold mb-2">Web Design</h4>
+        <p class="text-gray-600">Beautiful and responsive designs that engage your audience.</p>
+      </div>
+      <div class="bg-gray-100 p-6 rounded-xl shadow hover:shadow-lg transition">
+        <h4 class="text-xl font-semibold mb-2">Development</h4>
+        <p class="text-gray-600">Fast and reliable websites tailored to your needs.</p>
+      </div>
+      <div class="bg-gray-100 p-6 rounded-xl shadow hover:shadow-lg transition">
+        <h4 class="text-xl font-semibold mb-2">SEO & Marketing</h4>
+        <p class="text-gray-600">Boost your visibility and reach the right customers.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-16 px-6 bg-gray-50">
+    <h3 class="text-3xl font-bold text-center mb-10">Get in Touch</h3>
+    <form class="max-w-2xl mx-auto bg-white p-8 rounded-xl shadow space-y-4">
+      <input type="text" placeholder="Your Name" class="w-full border border-gray-300 p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+      <input type="email" placeholder="Your Email" class="w-full border border-gray-300 p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+      <textarea placeholder="Your Message" rows="4" class="w-full border border-gray-300 p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500"></textarea>
+      <button type="submit" class="w-full bg-indigo-600 text-white py-3 rounded-lg hover:bg-indigo-700">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center py-6 bg-white mt-10 shadow">
+    <p class="text-gray-500">© 2025 MyBrand. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
